@@ -1,0 +1,181 @@
+/* Universal box-sizing (Alternative Box Model) */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #f7fafc;
+    --surface: #ffffff;
+    --text: #032269;
+    --muted: #475569;
+    --accent: #0366d6;
+}
+
+html {
+    font-size: 100%;
+    /* 1rem = browser default (usually 16px) */
+}
+
+body {
+    margin: 0;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 1rem;
+    /* use rem units for scaling */
+    line-height: 1.6;
+    color: var(--text);
+    background-color: var(--bg);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Centered page wrapper */
+.wrapper {
+    width: min(64rem, 90%);
+    /* width less than 100% */
+    margin-left: auto;
+    margin-right: auto;
+    /* center via auto margins */
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    background: var(--surface);
+    padding: 1.25rem;
+    /* 1.25rem ~ 20px */
+    border: 1px solid rgba(15, 23, 42, 0.06);
+    border-radius: 0.75rem;
+    /* rounded corners */
+}
+
+header h1 {
+    font-size: 2rem;
+    margin: 0 0 0.5rem 0;
+    text-align: center;
+    text-shadow: 0 0.125rem 0.25rem rgba(15, 23, 42, 0.04);
+}
+
+.warehouse-image {
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-top: 1rem;
+}
+
+h3 {
+    font-size: 1.25rem;
+}
+
+h4 {
+    font-size: 1rem;
+}
+
+p {
+    margin: 0 0 1rem 0;
+    color: var(--muted);
+}
+
+/* Navigation */
+nav ul {
+    /* Flex container 1: a wrapping horizontal navigation row. */
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1rem 0;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    align-items: center;
+}
+
+nav a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* General link styling */
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Flex container 2: the image and copy share one row when room allows. */
+.overview-layout {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.overview-layout p,
+.warehouse-image {
+    flex: 1 1 20rem;
+}
+
+.warehouse-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+}
+
+/* Flex container 3: cards wrap into responsive columns with consistent spacing. */
+.topic-grid {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.topic-card {
+    flex: 1 1 20rem;
+    padding: 1.25rem;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.5rem;
+}
+
+.topic-card h3 {
+    margin-top: 0;
+}
+
+/* Footer */
+footer {
+    margin-top: 1.5rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.875rem;
+}
+
+/* Accessibility focus */
+*:focus {
+    outline-color: var(--accent);
+    outline-offset: 0.125rem;
+}
+
+/* Responsive tweaks */
+@media (min-width: 48rem) {
+    .wrapper {
+        padding: 2rem;
+    }
+
+    header h1 {
+        font-size: 2.25rem;
+    }
+}

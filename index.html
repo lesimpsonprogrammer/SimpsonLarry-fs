@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Data Warehouse</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="wrapper">
+        <header>
+            <h1>Data Warehouse</h1>
+            <!-- Flex Container is being used for primary navigation. -->
+            <nav>
+                <ul>
+                    <li><a href="#operational-databases">Operational Databases</a></li>
+                    <li><a href="#database">Database</a></li>
+                    <li><a href="#data-marts">Data Marts</a></li>
+                    <li><a href="#etl">ETL</a></li>
+                    <li><a href="#elt">ELT</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section id="operational-databases">
+                <h2>Operational Databases</h2>
+                <img class="warehouse-image" src="Data_Warehouse.png"
+                    alt="Diagram showing operational databases feeding a data warehouse and data marts">
+                <!-- The overview keeps the diagram and description aligned side by side on wide screens. -->
+                <div class="overview-layout">
+
+                    <p>Data warehouse and data marts overview, with data marts shown in the top right. In computing, a
+                        data warehouse (DW or DWH), also known as an enterprise data warehouse (EDW), is a system used
+                        for reporting and data analysis and is a core component of business intelligence. Data
+                        warehouses are central repositories of data integrated from disparate sources. They store
+                        current and historical data organized in a way that is optimized for data analysis, generation
+                        of reports, and developing insights across the integrated data. Data warehouses are intended to
+                        be used by analysts and managers to help make organizational decisions.</p>
+                </div>
+            </section>
+
+            <!-- Topic cards form the second flex container and wrap when space is limited. -->
+            <div class="topic-grid">
+                <section class="topic-card" id="database">
+                    <h3>Database:</h3>
+                    <p>A database is an organized collection of data, generally stored and accessed electronically from
+                        a computer system. The database management system (DBMS) is the software that interacts with end
+                        users, applications, and the database itself to capture and analyze the data.</p>
+                </section>
+
+                <section class="topic-card" id="data-marts">
+                    <h3>Data Marts:</h3>
+                    <p>A data mart is a simple form of a data warehouse that is focused on a single subject (or
+                        functional area), such as sales, finance, or marketing. Data marts can be built by drawing data
+                        from a single source or from multiple sources.</p>
+                </section>
+
+                <section class="topic-card" id="etl">
+                    <h3>Extraction, Transform, and Load (ETL):</h3>
+                    <p>ETL (Extract, Transform, Load) is a process in data warehousing responsible for pulling data out
+                        of the source systems and placing it into a data warehouse. ETL consists of extract, transform,
+                        and load steps.</p>
+                </section>
+
+                <section class="topic-card" id="elt">
+                    <h3>Extraction, Load, and Transfer (ELT):</h3>
+                    <p>ELT is a data integration process where data is extracted from source systems, loaded into a data
+                        warehouse, and then transformed within the warehouse.</p>
+                </section>
+            </div>
+        </main>
+
+        <footer>
+            Temp footer — Site: http://127.0.0.1:5500/index.html | Web Development | Full Sail University
+        </footer>
+    </div>
+</body>
+
+</html>
