@@ -4,14 +4,14 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Data Warehouse</title>
+    <title>Data Warehousing</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <div class="wrapper">
         <header>
-            <h1>Data Warehouse</h1>
+            <h1>Data Warehousing</h1>
             <!-- Flex Container is being used for primary navigation. -->
             <nav>
                 <ul>
@@ -22,6 +22,10 @@
                     <li><a href="#elt">ELT</a></li>
                 </ul>
             </nav>
+            <hr />
+            <label for="site-search">Conduct a Search here:</label>
+            <input type="search" id="site-search" name="search" />
+            <button type="button">Search</button>
         </header>
 
         <main>
@@ -71,17 +75,44 @@
                         warehouse, and then transformed within the warehouse.</p>
                 </section>
             </div>
-            <section>
-                <Div>
-                    <form action="contact us"></form>
-                </Div>
+            <section class="contact-section">
+                <h2>Contact Us</h2>
+                <!-- Group related controls so the form is easy to scan and style. -->
+                <form action="#" method="get" class="contact-form">
+                    <div class="form-field">
+                        <label for="name">Name:</label>
+                        <input type="text" name="name" id="name" required placeholder="Your name goes here">
+                    </div>
+
+                    <div class="form-field">
+                        <label for="email">Email:</label>
+                        <input type="email" name="email" id="email" required placeholder="Email address goes here">
+                    </div>
+
+                    <div class="form-field">
+                        <label for="comments">Comments:</label>
+                        <textarea name="comments" id="comments" rows="5"></textarea>
+                    </div>
+
+                    <div class="remember-field">
+                        <input type="checkbox" id="remember-me" name="remember" checked>
+                        <label for="remember-me">Remember me</label>
+                    </div>
+
+                    <!-- The submit control is styled in style.css, including its hover state. -->
+                    <input type="submit" value="Submit">
+                </form>
             </section>
         </main>
 
         <footer>
-            Temp footer — Site: http://127.0.0.1:5500/index.html | Web Development | Full Sail University
+            Temp footer — Site: http://127.0.0.1:5500/index.html | Full Sail University | Introduction
+            to Web Architecture | Professor Christopher Vincze
         </footer>
     </div>
+
+    <!-- Kept JavaScript at the end so the page content exists before the script runs. -->
+    <script src="main.js"></script>
 </body>
 
 </html>
